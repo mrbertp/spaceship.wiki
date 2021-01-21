@@ -9,7 +9,9 @@
 
 - Pathing:
 
-    ✔️ switchable adjustable trail
+    ✔️ switchable adjustable trail for ship
+
+    ⌛ switchable adjustable trail for bodies
 
     ✔️ static orbit calculation
 
@@ -17,4 +19,6 @@
 
     ✔️ nice-looking adjustable font
 
-    ⌛ useful physical info of ship and bodies
+    ✔️ useful physical info of ship
+
+    ⌛ useful physical info for bodies
