@@ -1,15 +1,20 @@
 ## Navigation:
 
-**Gravity:**
+- Gravity:
 
-    ✔️ realistic parameters
+
+    ✔️ realistic G constant
+
     ✔️ body-body and body-ship gravity calculation
 
-**Path:**
+- Pathing:
 
     ✔️ switchable adjustable trail
 
-**Information:**
+    ✔️ static orbit calculation
+
+- Information:
 
     ✔️ nice-looking adjustable font
-    ✔️ uhg
+
+    ✔️ 
