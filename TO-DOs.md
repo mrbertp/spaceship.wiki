@@ -17,4 +17,4 @@
 
     ✔️ nice-looking adjustable font
 
-    ✔️ useful physical info of ship and bodies
+    ⌛ useful physical info of ship and bodies
