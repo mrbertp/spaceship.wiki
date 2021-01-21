@@ -1,4 +1,4 @@
-# OVERVIEW
+## OVERVIEW
 
 The objective of this project is to simulate as realistically as possible the software of a hypothetical spaceship and its relationship with hypothetical hardware / structure of such spaceship.
 
@@ -9,20 +9,24 @@ The modules of the project are:
 - Communications
 - Structure
 
-# MODULES OF THE PROJECT:
+## MODULES OF THE PROJECT:
 
-## Navigation:
+- Navigation:
 
 Calculations for motion and path.
 
-## Life Support:
+- Life Support:
 
 Resources necessary to sustain life of crew.
 
-## Communications:
+- Communications:
 
 Protocols necessary for communication inside spaceship and between spaceship and the outside.
 
-## Structure:
+- Structure:
 
-Coordination of hardware and structural parts of spaceship
+Coordination of hardware and structural parts of spaceship.
+
+- Data:
+
+Resources and procedures related with data management.
