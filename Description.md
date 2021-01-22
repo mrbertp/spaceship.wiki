@@ -1,8 +1,8 @@
-# OVERVIEW
+# Overview
 
 The objective of this project is to simulate as realistically as possible the software of a hypothetical spaceship and its relationship with hypothetical hardware / structure of such spaceship.
 
-# MODULES OF THE PROJECT:
+# Modules of the Project:
 
 ## 🗺️ Navigation:
 
