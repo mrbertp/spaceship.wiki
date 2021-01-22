@@ -15,6 +15,8 @@
 
     ✔️ static orbit calculation
 
+    ⌛ dynamic orbit calculation
+
 - Information:
 
     ✔️ nice-looking adjustable font
