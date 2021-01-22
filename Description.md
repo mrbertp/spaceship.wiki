@@ -23,3 +23,7 @@ Coordination of hardware and structural parts of spaceship.
 ## 💾 Data:
 
 Resources and procedures related with data management.
+
+## ⚡ Energy:
+
+Methods for energy generation, conversion, storage and consumption. 
