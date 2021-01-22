@@ -11,8 +11,6 @@ The objective of this project is to simulate as realistically as possible the so
 - [Data](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-data)
 - [Energy](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-energy)
 
----
-
 ## 🗺️ Navigation
 
 Calculations for motion and path.
