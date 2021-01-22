@@ -4,12 +4,12 @@ The objective of this project is to simulate as realistically as possible the so
 
 # Modules of the Project:
 
-- [Navigation]()
-- [Life Support]()
-- [Communication]()
-- [Structure]()
-- [Data]()
-- [Energy]()
+- [Navigation](https://github.com/mrbertp/spaceship_simulator/wiki/Description#%EF%B8%8F-navigation)
+- [Life Support](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-life-support)
+- [Communication](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-communication)
+- [Structure](https://github.com/mrbertp/spaceship_simulator/wiki/Description#structure)
+- [Data](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-data)
+- [Energy](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-energy)
 
 ---
 
