@@ -4,26 +4,26 @@ The objective of this project is to simulate as realistically as possible the so
 
 # Modules of the Project:
 
-## 🗺️ Navigation:
+## 🗺️ Navigation
 
 Calculations for motion and path.
 
-## 🌱 Life Support:
+## 🌱 Life Support
 
 Resources necessary to sustain life of crew.
 
-## 📡 Communications:
+## 📡 Communications
 
 Protocols necessary for communication inside spaceship and between spaceship and the outside.
 
-## ⚙️ Structure:
+## ⚙️ Structure
 
 Coordination of hardware and structural parts of spaceship.
 
-## 💾 Data:
+## 💾 Data
 
 Resources and procedures related with data management.
 
-## ⚡ Energy:
+## ⚡ Energy
 
 Methods for energy generation, conversion, storage and consumption. 
