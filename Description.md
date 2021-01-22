@@ -4,7 +4,7 @@ The objective of this project is to simulate as realistically as possible the so
 
 # MODULES OF THE PROJECT:
 
-## 🗺️ Navigation:
+## 🧭 Navigation:
 
 Calculations for motion and path.
 
