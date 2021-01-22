@@ -12,7 +12,7 @@ Calculations for motion and path.
 
 Resources necessary to sustain life of crew.
 
-## 📡 Communications
+## 📡 Communication
 
 Protocols necessary for communication inside spaceship and between spaceship and the outside.
 
