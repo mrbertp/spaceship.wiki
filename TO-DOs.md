@@ -1,13 +1,12 @@
 ## Navigation:
 
-- Gravity:
-
+- Physics:
 
     ✔️ realistic G constant
 
     ✔️ body-body and body-ship gravity calculation
 
-- Pathing:
+- Navigation:
 
     ✔️ switchable adjustable trail for ship
 
@@ -17,7 +16,7 @@
 
     ⌛ dynamic orbit calculation
 
-- Information:
+- Simulator:
 
     ✔️ nice-looking adjustable font
 
