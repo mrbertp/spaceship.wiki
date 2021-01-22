@@ -23,4 +23,4 @@
 
     ✔️ useful physical info of ship
 
-    ⌛ useful physical info for bodies
+    ⌛ useful physical info of bodies
