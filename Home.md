@@ -1,5 +1,3 @@
-# Spaceship Simulator
-
 ## Table of Contents
 
 - [Description](https://github.com/mrbertp/spaceship_simulator/wiki/Description)
