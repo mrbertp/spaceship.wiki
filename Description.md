@@ -2,7 +2,7 @@
 
 The objective of this project is to simulate as realistically as possible the software of a hypothetical spaceship and its relationship with hypothetical hardware / structure of such spaceship.
 
-# Modules of the Project:
+# Subsystems of the spaceship:
 
 - [Navigation](https://github.com/mrbertp/spaceship_simulator/wiki/Description#%EF%B8%8F-navigation)
 - [Life Support](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-life-support)
