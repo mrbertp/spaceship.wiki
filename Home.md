@@ -5,4 +5,3 @@ _Spaceship Simulator_ is a Pyhton-coded approach to simulate the software and, s
 ## Table of Contents
 
 - [Description](https://github.com/mrbertp/spaceship_simulator/wiki/Description)
-- [TO DOs](https://github.com/mrbertp/spaceship_simulator/wiki/TO-DOs)
