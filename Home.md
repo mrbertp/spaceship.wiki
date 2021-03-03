@@ -1,6 +1,6 @@
 ## Presentation
 
-_Spaceship Simulator_ is a Pyhton-coded approach to simulate the software and, secondarily, the accompanying hardware and physical parts of a hypothetical present/futuristic spaceship.
+_Spaceship Simulator_ is a Pyhton-coded approach to simulate the software and, secondarily, the accompanying hardware of a hypothetical present/futuristic spaceship.
 
 ## Table of Contents
 
