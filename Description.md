@@ -1,6 +1,6 @@
 # Overview
 
-The objective of this project is to simulate as realistically as possible the software of a hypothetical spaceship and its relationship with hypothetical hardware / structure of such spaceship.
+The objective of this project is to simulate, as realistically as possible, the software of a hypothetical spaceship and its relationship with hypothetical hardware / structure of such spaceship.
 
 # Subsystems of the spaceship:
 
