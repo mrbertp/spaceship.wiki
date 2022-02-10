@@ -13,7 +13,7 @@ The objective of this project is to simulate, as realistically as possible, the 
 
 ## 🗺️ Navigation
 
-Calculations for motion and path.
+Calculations for orientation, motion and path.
 
 [🔼 Top](https://github.com/mrbertp/spaceship_simulator/wiki/Description)
 
