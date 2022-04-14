@@ -15,8 +15,11 @@ Using this equation can relate the intensity and distances of two points with:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\frac{I_2}{I_1}=\(\frac{d_1}{d_2}\\)^2">
 
+>💭 Variable irradiance depending on incidence angle
+
 When the light beam falls upon the solar panel, part of its energy is converted into electricity according to the efficiency of the panel:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\epsilon=\frac{E_{elec}}{E_{light}}">
 
->💭 Variable light intensity depending on incidence angle
+Solar panels will be set to have an _efficiency of 33%_.
+
