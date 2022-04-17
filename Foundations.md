@@ -21,5 +21,5 @@ When the light beam falls upon the solar panel, part of its energy is converted 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\epsilon=\frac{E_{elec}}{E_{light}}">
 
-Solar panels will be set to have an _efficiency of 33%_.
+Solar panels will be set to have an _efficiency of 30%_.
 
