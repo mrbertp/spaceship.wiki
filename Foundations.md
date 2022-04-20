@@ -23,7 +23,7 @@ where:
 * _k_ (W): Constant
 * _d_ (m): Distance between light source (sun surface) and solar panel
 
-Using this equation can relate the intensity and distances of two points with:
+Using this equation, one can relate the intensity and distances of two points with:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\frac{I_2}{I_1}=\(\frac{d_1}{d_2}\\)^2">
 
