@@ -8,7 +8,7 @@ This heat is converted to electricity according to a ratio:
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\epsilon_T=\frac{E_{elec}}{E_{thermal}}">
 
-RTGs will be set to have an _efficiency of 8%_.
+RTGs is set to have an _efficiency of 8%_.
 
 ## PVMs
 
@@ -33,5 +33,5 @@ When the light beam falls upon the solar panel, part of its energy is converted 
 
 <img src="https://render.githubusercontent.com/render/math?math=\Large\color{white}\epsilon_P=\frac{E_{elec}}{E_{light}}">
 
-PVMs will be set to have an _efficiency of 30%_.
+PVMs is set to have an _efficiency of 30%_.
 
