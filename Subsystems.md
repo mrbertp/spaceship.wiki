@@ -4,12 +4,12 @@ The objective of this project is to simulate, as realistically as possible, the 
 
 # Subsystems of the spaceship
 
-- [Navigation](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems-navigation)
-- [Life Support](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-life-support)
-- [Communication](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-communication)
-- [Structure](https://github.com/mrbertp/spaceship_simulator/wiki/Description#%EF%B8%8F-structure)
-- [Data](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-data)
-- [Energy](https://github.com/mrbertp/spaceship_simulator/wiki/Description#-energy)
+- [Navigation](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-navigation)
+- [Life Support](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-life-support)
+- [Communication](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-communication)
+- [Structure](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-structure)
+- [Data](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-data)
+- [Energy](https://github.com/mrbertp/spaceship_simulator/wiki/Subsystems#-energy)
 
 ## 🗺️ Navigation
 
