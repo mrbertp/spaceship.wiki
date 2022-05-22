@@ -4,4 +4,4 @@ _Spaceship Simulator_ is a project whose aim is to simulate the software and the
 
 ## Table of Contents
 
-- [Subsystems](https://github.com/mrbertp/spaceship_simulator/wiki/Description)
+- [Subsystems](https://github.com/mrbertp/spaceship/wiki/Subsystems)
