@@ -5,7 +5,6 @@
   - [x] 3D representation
     - [x] rotations
     - [ ] translation
-
 - [x] Trails
 - [ ] Orbit calculation
 
