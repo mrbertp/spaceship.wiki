@@ -2,7 +2,8 @@
 
 - [x] 3D map
   - [x] 3D coordinate system
-  - [x] 3D representation
+  - [ ] 3D representation
+    - [x] representation
     - [ ] rotations
     - [ ] translation
   - [x] custom map
