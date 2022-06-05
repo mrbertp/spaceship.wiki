@@ -1,7 +1,10 @@
 ## Navigation
 
-- [x] 3D representation of map
- - [x] 3D coordinate system
+- [x] 3D map
+  - [x] 3D coordinate system
+  - [x] 3D representation
+    - [x] rotations
+    - [x] translation
 - [x] Trails
 - [ ] Orbit calculation
 
