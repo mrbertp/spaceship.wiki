@@ -4,7 +4,7 @@
   - [x] 3D coordinate system
   - [ ] 3D representation
     - [x] representation
-    - [ ] rotations
+    - [ ] rotation
     - [ ] translation
   - [x] custom map
 - [x] Information on screen
