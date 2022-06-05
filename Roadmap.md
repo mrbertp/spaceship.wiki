@@ -8,7 +8,7 @@
 
 - [x] Trails
 - [ ] Orbit calculation
-- [ ]Flight control
+- [ ] Flight control
   - [ ] Free
   - [ ] Auto
   - [ ] Manual
