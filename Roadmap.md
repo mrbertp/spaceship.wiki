@@ -5,6 +5,8 @@
   - [x] 3D representation
     - [x] rotations
     - [ ] translation
+  - [x] custom map
+- [x] Information on screen
 
 - [x] Trails
 
