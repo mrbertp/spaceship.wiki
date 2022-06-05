@@ -10,6 +10,8 @@
 
 - [x] Trails
 
+- [ ] Random bodies
+
 - [ ] Orbit calculation
 
 - [ ] Flight control
