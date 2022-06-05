@@ -4,7 +4,8 @@
   - [x] 3D coordinate system
   - [x] 3D representation
     - [x] rotations
-    - [x] translation
+    - [ ] translation
+
 - [x] Trails
 - [ ] Orbit calculation
 
