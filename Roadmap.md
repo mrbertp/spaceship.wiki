@@ -2,17 +2,17 @@
 
 - [x] 3D map
   - [x] 3D coordinate system
-  - [ ] 3D representation
+  - [x] 3D representation
     - [x] representation
-    - [ ] rotation
-    - [ ] translation
-    - [ ] zoom
+    - [x] rotation
+    - [x] translation
+    - [x] zoom
   - [x] custom map
 - [x] Information on screen
 
 - [x] Trails
 
-- [ ] Random bodies
+- [x] Random bodies
 
 - [ ] Orbit calculation
 
