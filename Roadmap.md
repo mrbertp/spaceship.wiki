@@ -6,6 +6,7 @@
     - [x] representation
     - [ ] rotation
     - [ ] translation
+    - [ ] zoom
   - [x] custom map
 - [x] Information on screen
 
