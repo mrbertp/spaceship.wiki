@@ -21,7 +21,7 @@ The intensity of the light reaching the surface of the solar panels is defined b
 where:
 * _I_ (W/m^2): Light intensity
 * _k_ (W): Constant
-* _d_ (m): Distance between light source (sun surface) and solar panel
+* _d_ (m): Distance between light source (sun center) and solar panel
 
 Using this equation, one can relate the intensity and distances of two points with:
 
